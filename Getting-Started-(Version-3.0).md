@@ -183,7 +183,7 @@ Calling the `Start` method on the `IGame` interface will result in the following
 
 ## Add Console Logging
 
-The SharpDL game engine allows you to inject whatever logging framework you want to use (provided that the framework implements a provider for the `using Microsoft.Extensions.Logging` framework).
+The SharpDL game engine allows you to inject whatever logging framework you want to use (provided that the framework implements a provider for the `Microsoft.Extensions.Logging` framework).
 
 1. Add the `Microsoft.Extensions.Logging.Console` NuGet package to your game project.
 
