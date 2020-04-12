@@ -213,7 +213,7 @@ The SharpDL game engine allows you to inject whatever logging framework you want
    public MainGame(IGameEngine engine, ILogger<MainGame> logger)
    {
    	this.engine = engine;
-       this.logger = logger;
+   	this.logger = logger;
    	engine.Initialize = () => Initialize();
    	engine.LoadContent = () => LoadContent();
    	engine.Draw = (gameTime) => Draw(gameTime);
@@ -230,7 +230,7 @@ The SharpDL game engine allows you to inject whatever logging framework you want
    {
    	Surface surface = new Surface("image.png", SurfaceType.PNG);
    	texture = new Texture(renderer, surface);
-       logger.LogInformation("LoadContent finished.");
+   	logger.LogInformation("LoadContent finished.");
    }
    ```
 
