@@ -1,5 +1,3 @@
-# Introduction
-
 ## The Game Loop
 
 Calling the `Run` method on the `Game` class will result in the following:
