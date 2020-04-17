@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Version 3.0 rearchitected the structure of the engine to favor [composition over inheritance](https://en.wikipedia.org/wiki/Composition_over_inheritance). As such, it will help to understand the fundamentals of [dependency injection](https://en.wikipedia.org/wiki/Dependency_injection). Don't worry, you don't need to be an expert to use the framework. 
 
@@ -8,7 +8,7 @@ SharpDL has helper extensions which make wiring up all of its inner dependencies
 
 ## The Game Loop
 
-Calling the `Start` method on the `IGame` interface will result in the following:
+Calling the `Start` method on the `IGameEngine` interface will result in the following:
 
 1. `Initialize` will initialize `SDL` with `SDL_INIT_EVERYTHING` flag, initialize `SDL_ttf`, and initialize `SDL_image`.
 2. `LoadContent` will perform a no-op.
